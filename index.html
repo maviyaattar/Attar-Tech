@@ -1,1 +1,1502 @@
-nothing
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attar Technologies | Professional Websites That Grow Your Business</title>
+    <meta name="description" content="Custom web development for Hospitals, Clinics, Restaurants, Gyms, Coaching Classes & Local Businesses by Maviya Attar. Get a complete website for ₹3000.">
+    
+    <!-- Favicon for all devices using logo.png in the main directory -->
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Amiri for Arabic signature -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            800: '#0c1e3d',
+                            900: '#081A3A',
+                            950: '#040d1f',
+                        },
+                        electric: {
+                            400: '#60a5fa',
+                            500: '#3B82F6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        arabic: ['"Amiri"', 'serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .glass-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.9) 100%);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.9);
+        }
+        .bg-grid-pattern {
+            background-size: 32px 32px;
+            background-image: 
+                linear-gradient(to right, rgba(8, 26, 58, 0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(8, 26, 58, 0.035) 1px, transparent 1px);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #081A3A 0%, #2563eb 60%, #3B82F6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Custom scrollbar for demo viewer */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-electric-500 selection:text-white">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-navy-900 text-slate-200 text-xs sm:text-sm py-2.5 px-4 text-center font-medium border-b border-navy-800 flex items-center justify-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+        <span>Offer: Custom Business Website + <b>Free Domain & Free Hosting</b> at <b>₹3000</b></span>
+        <a href="https://wa.me/919272486121?text=Hi%20Attar%20Technologies,%20I%20want%20to%20claim%20the%20Rs.3000%20Website%20Package." target="_blank" class="underline text-electric-400 hover:text-white ml-1 font-bold">WhatsApp Direct &rarr;</a>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-40 w-full glass-panel border-b border-slate-200/80 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo using logo.png -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 transition-transform group-hover:scale-105">
+                        <img src="logo.png" alt="Attar Technologies Logo" class="w-full h-full object-contain">
+                    </div>
+                    <div>
+                        <span class="text-xl font-extrabold tracking-tight text-navy-900 block leading-tight">ATTAR</span>
+                        <span class="text-[10px] sm:text-xs font-semibold tracking-widest text-electric-600 uppercase block">Technologies</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-7 font-medium text-slate-600 text-sm">
+                    <a href="#services" class="hover:text-electric-600 transition-colors">Services</a>
+                    <a href="#demos" class="hover:text-electric-600 transition-colors">Demo Websites</a>
+                    <a href="#why-us" class="hover:text-electric-600 transition-colors">Why Choose Us</a>
+                    <a href="#pricing" class="hover:text-electric-600 transition-colors">Pricing</a>
+                    <a href="#founder" class="hover:text-electric-600 transition-colors">About Founder</a>
+                    <a href="#faq" class="hover:text-electric-600 transition-colors">FAQ</a>
+                </nav>
+
+                <!-- Actions -->
+                <div class="hidden md:flex items-center gap-3">
+                    <button onclick="openConsultationModal()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 font-semibold text-xs sm:text-sm transition-all shadow-sm border border-slate-200">
+                        Get Consultation
+                    </button>
+                    <a href="https://wa.me/919272486121?text=Hi%20Maviya%20Attar,%20I%20want%20to%20get%20a%20website%20built%20for%20Rs.3000." target="_blank" class="px-5 py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-semibold text-xs sm:text-sm transition-all shadow-md shadow-electric-500/20 hover:shadow-electric-500/30 flex items-center gap-1.5">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>WhatsApp @ ₹3000</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-toggle" class="md:hidden p-2 text-slate-700 hover:text-navy-900 focus:outline-none">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white/95 px-5 pt-3 pb-6 space-y-3 shadow-lg">
+            <a href="#services" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium border-b border-slate-100">Services</a>
+            <a href="#demos" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium border-b border-slate-100">Demo Websites</a>
+            <a href="#why-us" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium border-b border-slate-100">Why Choose Us</a>
+            <a href="#pricing" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium border-b border-slate-100">Pricing</a>
+            <a href="#founder" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium border-b border-slate-100">About Founder</a>
+            <a href="#faq" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium border-b border-slate-100">FAQ</a>
+            <div class="pt-3 grid grid-cols-1 gap-2">
+                <button onclick="toggleMobileMenu(); openConsultationModal()" class="w-full text-center py-3 rounded-xl bg-slate-100 text-navy-900 font-semibold text-sm border border-slate-200">
+                    Get Free Consultation
+                </button>
+                <a href="https://wa.me/919272486121?text=Hi%20Attar%20Technologies,%20I%20want%20to%20get%20a%20website%20built%20for%20Rs.3000." target="_blank" class="w-full text-center py-3 rounded-xl bg-emerald-600 text-white font-semibold text-sm flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i> Direct WhatsApp (+919272486121)
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-10 pb-16 md:pt-20 md:pb-28 overflow-hidden bg-grid-pattern">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] sm:w-[700px] h-[300px] bg-electric-500/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <!-- Brand Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200/90 shadow-sm text-xs font-semibold text-navy-900 mb-6 animate-float">
+                <span class="flex h-2 w-2 rounded-full bg-electric-500"></span>
+                Attar Technologies &bull; Software & Web Solutions
+            </div>
+
+            <!-- Central Hero Logo -->
+            <div class="flex justify-center mb-6">
+                <div class="p-5 sm:p-6 rounded-3xl bg-white/90 border border-slate-200/90 shadow-xl backdrop-blur-md group hover:border-electric-500/40 transition-all duration-300">
+                    <div class="w-20 h-20 sm:w-24 sm:h-24">
+                        <img src="logo.png" alt="Attar Technologies Logo" class="w-full h-full object-contain">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-navy-900 tracking-tight leading-[1.15] max-w-4xl mx-auto mb-6">
+                Professional Websites That <span class="gradient-text">Grow Your Business</span>
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-base sm:text-xl text-slate-600 max-w-3xl mx-auto font-normal leading-relaxed mb-8 sm:mb-10 px-2">
+                Custom websites for <span class="font-semibold text-navy-900">Hospitals, Clinics, Restaurants, Gyms, Coaching Classes, Shops</span> and <span class="font-semibold text-navy-900">Local Businesses</span>.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14 px-4">
+                <a href="#demos" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-bold text-base transition-all shadow-lg shadow-electric-500/25 flex items-center justify-center gap-2 group">
+                    <i data-lucide="layout" class="w-5 h-5"></i>
+                    <span>View Demo Websites</span>
+                    <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+                <a href="https://wa.me/919272486121?text=Hi%20Attar%20Technologies,%20I%20want%20to%20get%20a%20free%20consultation%20for%20my%20business%20website." target="_blank" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-base transition-all shadow-md flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    <span>WhatsApp (+919272486121)</span>
+                </a>
+            </div>
+
+            <!-- TRUST BADGES GRID -->
+            <div class="max-w-5xl mx-auto">
+                <p class="text-[11px] sm:text-xs font-bold text-slate-400 uppercase tracking-widest mb-6">Included Free With Every Business Website</p>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3">
+                    
+                    <div class="glass-card p-3.5 rounded-2xl flex flex-col items-center gap-2 text-center hover:border-electric-500/40 transition-all">
+                        <div class="p-2.5 rounded-xl bg-electric-500/10 text-electric-600">
+                            <i data-lucide="smartphone" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-bold text-navy-900">Mobile Friendly</span>
+                    </div>
+
+                    <div class="glass-card p-3.5 rounded-2xl flex flex-col items-center gap-2 text-center hover:border-electric-500/40 transition-all">
+                        <div class="p-2.5 rounded-xl bg-electric-500/10 text-electric-600">
+                            <i data-lucide="globe" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-bold text-navy-900">Free Domain</span>
+                    </div>
+
+                    <div class="glass-card p-3.5 rounded-2xl flex flex-col items-center gap-2 text-center hover:border-electric-500/40 transition-all">
+                        <div class="p-2.5 rounded-xl bg-electric-500/10 text-electric-600">
+                            <i data-lucide="server" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-bold text-navy-900">Free Hosting</span>
+                    </div>
+
+                    <div class="glass-card p-3.5 rounded-2xl flex flex-col items-center gap-2 text-center hover:border-electric-500/40 transition-all">
+                        <div class="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-600">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-bold text-navy-900">WhatsApp Integration</span>
+                    </div>
+
+                    <div class="glass-card p-3.5 rounded-2xl flex flex-col items-center gap-2 text-center hover:border-electric-500/40 transition-all">
+                        <div class="p-2.5 rounded-xl bg-electric-500/10 text-electric-600">
+                            <i data-lucide="zap" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-bold text-navy-900">Fast Delivery</span>
+                    </div>
+
+                    <div class="glass-card p-3.5 rounded-2xl flex flex-col items-center gap-2 text-center hover:border-electric-500/40 transition-all">
+                        <div class="p-2.5 rounded-xl bg-electric-500/10 text-electric-600">
+                            <i data-lucide="tag" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-bold text-navy-900">Affordable Pricing</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-16 sm:py-20 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-extrabold tracking-widest text-electric-600 uppercase">Services We Offer</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 tracking-tight mt-2">Customized Web Solutions</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">We design custom web solutions built specifically to convert local visitors into paying customers.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-electric-500/50 hover:bg-white hover:shadow-xl hover:shadow-electric-500/5 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center mb-5 group-hover:bg-electric-600 transition-colors">
+                        <i data-lucide="briefcase" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Business Websites</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Corporate & agency sites engineered for high credibility, lead capture, and immediate trust.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-electric-500/50 hover:bg-white hover:shadow-xl hover:shadow-electric-500/5 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center mb-5 group-hover:bg-electric-600 transition-colors">
+                        <i data-lucide="building-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Hospital Websites</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Multi-specialty hospital portals with doctor rosters, OPD schedules, emergency contacts, and appointment forms.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-electric-500/50 hover:bg-white hover:shadow-xl hover:shadow-electric-500/5 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center mb-5 group-hover:bg-electric-600 transition-colors">
+                        <i data-lucide="stethoscope" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Clinic Websites</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Doctor & dental clinic websites with online booking, treatment price cards, and instant Google Map routing.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-electric-500/50 hover:bg-white hover:shadow-xl hover:shadow-electric-500/5 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center mb-5 group-hover:bg-electric-600 transition-colors">
+                        <i data-lucide="utensils" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Restaurant Websites</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Digital QR menus, table reservations, dish galleries, and direct WhatsApp food ordering.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-electric-500/50 hover:bg-white hover:shadow-xl hover:shadow-electric-500/5 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center mb-5 group-hover:bg-electric-600 transition-colors">
+                        <i data-lucide="dumbbell" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Gym Websites</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Fitness studio websites with membership plan comparison, trainer showcase, and free trial pass request.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-electric-500/50 hover:bg-white hover:shadow-xl hover:shadow-electric-500/5 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center mb-5 group-hover:bg-electric-600 transition-colors">
+                        <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Coaching Websites</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Educational institute portals displaying course lists, batch timings, topper results, and inquiry forms.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-electric-500/50 hover:bg-white hover:shadow-xl hover:shadow-electric-500/5 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center mb-5 group-hover:bg-electric-600 transition-colors">
+                        <i data-lucide="user-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Portfolio Websites</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Sleek personal branding sites for professionals, architects, designers, and consultants.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-electric-500/50 hover:bg-white hover:shadow-xl hover:shadow-electric-500/5 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center mb-5 group-hover:bg-electric-600 transition-colors">
+                        <i data-lucide="sparkles" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Landing Pages</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">High-converting single-page sites built specifically for ad campaigns, launches, and lead capture.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- DEMO TEMPLATES GALLERY -->
+    <section id="demos" class="py-16 sm:py-20 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8">
+                <div>
+                    <span class="text-xs font-extrabold tracking-widest text-electric-600 uppercase">Live Templates Gallery</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 tracking-tight mt-1">Explore Ready-Made Demos</h2>
+                    <p class="text-slate-600 mt-2 text-sm sm:text-base">Click any template card to test the interactive multi-page live website demo.</p>
+                </div>
+
+                <!-- Category Filter -->
+                <div class="mt-4 md:mt-0 flex flex-wrap gap-2" id="filter-buttons">
+                    <button onclick="filterDemos('all')" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-bold bg-navy-900 text-white transition-all">All Demos</button>
+                    <button onclick="filterDemos('health')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-600 hover:bg-slate-200 border border-slate-200 transition-all">Healthcare</button>
+                    <button onclick="filterDemos('food')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-600 hover:bg-slate-200 border border-slate-200 transition-all">Food & Stays</button>
+                    <button onclick="filterDemos('fitness')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-600 hover:bg-slate-200 border border-slate-200 transition-all">Fitness & Salon</button>
+                    <button onclick="filterDemos('edu')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-600 hover:bg-slate-200 border border-slate-200 transition-all">Edu & Business</button>
+                </div>
+            </div>
+
+            <!-- Demo Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="demo-grid">
+
+                <!-- Demo Card 1: Hospital -->
+                <div class="demo-card health glass-card rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=800&q=80" alt="Hospital Website" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 bg-navy-900/90 text-electric-400 border border-electric-500/30 px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                            Hospital Demo
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-navy-900 text-lg">Hospital Website</h3>
+                            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Includes Doctor rosters, OPD schedules, emergency contacts & appointment booking.</p>
+                        </div>
+                        <button onclick="openLiveDemo('hospital')" class="mt-4 w-full py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-bold text-xs transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="eye" class="w-4 h-4"></i> Test Live Demo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Demo Card 2: Clinic -->
+                <div class="demo-card health glass-card rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" alt="Clinic Website" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 bg-navy-900/90 text-teal-400 border border-teal-500/30 px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                            Clinic Demo
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-navy-900 text-lg">Clinic Website</h3>
+                            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Clean layout for doctors & dentists with treatment rates and instant booking.</p>
+                        </div>
+                        <button onclick="openLiveDemo('clinic')" class="mt-4 w-full py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-bold text-xs transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="eye" class="w-4 h-4"></i> Test Live Demo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Demo Card 3: Restaurant -->
+                <div class="demo-card food glass-card rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Restaurant Website" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 bg-navy-900/90 text-amber-400 border border-amber-500/30 px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                            Restaurant Demo
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-navy-900 text-lg">Restaurant Website</h3>
+                            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Digital QR menus, table reservation forms, dish galleries & WhatsApp orders.</p>
+                        </div>
+                        <button onclick="openLiveDemo('restaurant')" class="mt-4 w-full py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-bold text-xs transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="eye" class="w-4 h-4"></i> Test Live Demo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Demo Card 4: Gym -->
+                <div class="demo-card fitness glass-card rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Gym Website" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 bg-navy-900/90 text-red-400 border border-red-500/30 px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                            Gym Demo
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-navy-900 text-lg">Gym Website</h3>
+                            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Fitness plans showcase, trainer bios, class timings & free trial pass form.</p>
+                        </div>
+                        <button onclick="openLiveDemo('gym')" class="mt-4 w-full py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-bold text-xs transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="eye" class="w-4 h-4"></i> Test Live Demo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Demo Card 5: Coaching Institute -->
+                <div class="demo-card edu glass-card rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="Coaching Website" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 bg-navy-900/90 text-indigo-400 border border-indigo-500/30 px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                            Coaching Demo
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-navy-900 text-lg">Coaching Institute</h3>
+                            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Course catalog, topper hall of fame, batch timings & online admission form.</p>
+                        </div>
+                        <button onclick="openLiveDemo('coaching')" class="mt-4 w-full py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-bold text-xs transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="eye" class="w-4 h-4"></i> Test Live Demo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Demo Card 6: Hotel -->
+                <div class="demo-card food glass-card rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Hotel Website" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 bg-navy-900/90 text-yellow-400 border border-yellow-500/30 px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                            Hotel Demo
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-navy-900 text-lg">Hotel Website</h3>
+                            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Room categories, luxury amenities list, guest inquiry form & gallery.</p>
+                        </div>
+                        <button onclick="openLiveDemo('hotel')" class="mt-4 w-full py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-bold text-xs transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="eye" class="w-4 h-4"></i> Test Live Demo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Demo Card 7: Salon -->
+                <div class="demo-card fitness glass-card rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Salon Website" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 bg-navy-900/90 text-rose-400 border border-rose-500/30 px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                            Salon Demo
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-navy-900 text-lg">Salon Website</h3>
+                            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Hair, skin & bridal service rate card, appointment booking & photo portfolio.</p>
+                        </div>
+                        <button onclick="openLiveDemo('salon')" class="mt-4 w-full py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-bold text-xs transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="eye" class="w-4 h-4"></i> Test Live Demo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Demo Card 8: Local Business -->
+                <div class="demo-card edu glass-card rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="Local Business Website" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 bg-navy-900/90 text-cyan-400 border border-cyan-500/30 px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                            Shop Demo
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-navy-900 text-lg">Local Business Website</h3>
+                            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Retail shop showcase, store timings, instant call button & map pin.</p>
+                        </div>
+                        <button onclick="openLiveDemo('retail')" class="mt-4 w-full py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-bold text-xs transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="eye" class="w-4 h-4"></i> Test Live Demo
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US SECTION -->
+    <section id="why-us" class="py-16 sm:py-20 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-extrabold tracking-widest text-electric-600 uppercase">Enterprise Engineering</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 tracking-tight mt-1">Why Choose Attar Technologies</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">We build modern SaaS-level web products engineered to generate daily customer leads.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                
+                <div class="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg transition-all">
+                    <div class="p-3 rounded-xl bg-electric-500/10 text-electric-600 shrink-0">
+                        <i data-lucide="layout-template" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base sm:text-lg mb-1">Modern UI/UX</h3>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Clean SaaS aesthetic comparable to Stripe, Framer, and Linear built with high visual standards.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg transition-all">
+                    <div class="p-3 rounded-xl bg-electric-500/10 text-electric-600 shrink-0">
+                        <i data-lucide="search" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base sm:text-lg mb-1">SEO Friendly</h3>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Meta tags and structured code optimization so local customers find your business on Google Search.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg transition-all">
+                    <div class="p-3 rounded-xl bg-electric-500/10 text-electric-600 shrink-0">
+                        <i data-lucide="gauge" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base sm:text-lg mb-1">Fast Loading</h3>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Instant loading times ensure visitors stay engaged and never leave due to lag.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg transition-all">
+                    <div class="p-3 rounded-xl bg-electric-500/10 text-electric-600 shrink-0">
+                        <i data-lucide="smartphone" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base sm:text-lg mb-1">Mobile Responsive</h3>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Flawless design adaptation across all devices—smartphones, tablets, and desktops.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg transition-all">
+                    <div class="p-3 rounded-xl bg-electric-500/10 text-electric-600 shrink-0">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base sm:text-lg mb-1">Secure Hosting</h3>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Free SSL certificate included with high uptime cloud infrastructure.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg transition-all">
+                    <div class="p-3 rounded-xl bg-emerald-500/10 text-emerald-600 shrink-0">
+                        <i data-lucide="message-square" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base sm:text-lg mb-1">WhatsApp Chat Integration</h3>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">One-tap WhatsApp button (+919272486121) allows customers to start a direct chat with your business instantly.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="py-16 sm:py-20 bg-grid-pattern relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-extrabold tracking-widest text-electric-600 uppercase">Clear All-Inclusive Pricing</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 tracking-tight mt-1">Single Premium Plan</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">Everything required to build and launch your business website online.</p>
+            </div>
+
+            <!-- Single Pricing Card -->
+            <div class="max-w-xl mx-auto">
+                <div class="relative rounded-3xl bg-white border-2 border-electric-500 shadow-2xl overflow-hidden p-6 sm:p-10">
+                    <div class="absolute top-0 right-0 bg-electric-600 text-white text-[10px] sm:text-xs font-extrabold uppercase px-5 py-1.5 rounded-bl-2xl tracking-wider">
+                        Most Popular Package
+                    </div>
+
+                    <div class="mb-6">
+                        <h3 class="text-xl sm:text-2xl font-bold text-navy-900">Complete Business Website</h3>
+                        <p class="text-slate-500 text-xs sm:text-sm mt-1">Custom designed and hosted for your brand</p>
+                    </div>
+
+                    <div class="flex items-baseline gap-2 mb-8 pb-6 border-b border-slate-200">
+                        <span class="text-4xl sm:text-6xl font-black text-navy-900">₹3000</span>
+                        <span class="text-slate-500 font-semibold text-xs sm:text-sm">/ one-time investment</span>
+                    </div>
+
+                    <ul class="space-y-3.5 mb-8">
+                        <li class="flex items-center gap-3 text-slate-700 font-medium text-xs sm:text-sm">
+                            <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </div>
+                            <span><b>Professional Website</b> (Custom tailored design)</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium text-xs sm:text-sm">
+                            <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </div>
+                            <span><b>Free Custom Domain</b> (.com / .in domain included)</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium text-xs sm:text-sm">
+                            <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </div>
+                            <span><b>Free Fast Hosting</b> (1 Year included with SSL security)</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium text-xs sm:text-sm">
+                            <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </div>
+                            <span><b>WhatsApp Button</b> (Direct customer lead chats to +919272486121)</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium text-xs sm:text-sm">
+                            <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </div>
+                            <span><b>Contact Form</b> (Leads delivered directly to you)</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium text-xs sm:text-sm">
+                            <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </div>
+                            <span><b>Mobile Responsive Design</b> (Optimized for all screens)</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium text-xs sm:text-sm">
+                            <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </div>
+                            <span><b>Basic SEO Setup</b> (Google indexing & meta configuration)</span>
+                        </li>
+                    </ul>
+
+                    <a href="https://wa.me/919272486121?text=Hi%20Maviya%20Attar,%20I%20want%20to%20order%20the%20Rs.3000%20Website%20Package." target="_blank" class="w-full py-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm sm:text-base transition-all shadow-lg shadow-emerald-500/25 flex items-center justify-center gap-2">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        <span>Order Now on WhatsApp @ ₹3000</span>
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <p class="text-center text-[11px] text-slate-400 mt-4">Delivered in 3-5 days &bull; Contact: +919272486121</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT FOUNDER SECTION (MAVIYA ATTAR) -->
+    <section id="founder" class="py-16 sm:py-20 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto glass-card rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-xl relative overflow-hidden">
+                <div class="flex flex-col md:flex-row items-center gap-8 relative z-10">
+                    
+                    <!-- Geometric Tech Emblem for Maviya Attar using logo.png (NO PHOTO) -->
+                    <div class="shrink-0">
+                        <div class="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl bg-navy-900 text-white flex flex-col items-center justify-center p-4 shadow-xl border-2 border-electric-500 relative">
+                            <div class="w-14 h-14 sm:w-16 sm:h-16 mb-1">
+                                <img src="logo.png" alt="Attar Technologies Logo" class="w-full h-full object-contain">
+                            </div>
+                            <span class="text-[10px] font-bold tracking-widest text-electric-400">FOUNDER</span>
+                        </div>
+                    </div>
+
+                    <!-- Founder Info: Maviya Attar -->
+                    <div class="flex-1 text-center md:text-left space-y-4">
+                        <div>
+                            <span class="text-xs font-extrabold tracking-widest text-electric-600 uppercase">Meet The Founder</span>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Maviya Attar</h3>
+                            <p class="text-electric-600 font-semibold text-xs sm:text-sm">Lead Software Engineer & Web Developer</p>
+                        </div>
+
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                            At <b>Attar Technologies</b>, we build modern web products that empower business owners with an authentic, conversion-focused online identity.
+                        </p>
+
+                        <!-- Contact & WhatsApp Badges -->
+                        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-1">
+                            <a href="https://maviyaattar.dev" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-xs font-bold text-navy-900 bg-slate-100 hover:bg-slate-200 px-3.5 py-2 rounded-lg border border-slate-200 transition-colors">
+                                <i data-lucide="globe" class="w-4 h-4 text-electric-600"></i>
+                                <span>maviyaattar.dev</span>
+                                <i data-lucide="external-link" class="w-3 h-3 text-slate-400"></i>
+                            </a>
+
+                            <button onclick="copyFounderEmail()" class="inline-flex items-center gap-2 text-xs font-bold text-navy-900 bg-slate-100 hover:bg-slate-200 px-3.5 py-2 rounded-lg border border-slate-200 transition-colors">
+                                <i data-lucide="mail" class="w-4 h-4 text-electric-600"></i>
+                                <span id="email-text">contact@maviyaattar.dev</span>
+                                <i data-lucide="copy" class="w-3 h-3 text-slate-400"></i>
+                            </button>
+
+                            <a href="https://wa.me/919272486121?text=Hi%20Maviya%20Attar,%20I%20saw%20your%20website%20and%20want%20to%20connect." target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-500 px-3.5 py-2 rounded-lg transition-colors">
+                                <i data-lucide="phone" class="w-4 h-4"></i>
+                                <span>+919272486121</span>
+                            </a>
+                        </div>
+
+                        <!-- Mandatory AI Trust Statement -->
+                        <div class="mt-4 p-4 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 text-xs sm:text-sm font-medium flex items-start gap-3 text-left">
+                            <div class="p-1 rounded bg-electric-500/10 text-electric-600 shrink-0 mt-0.5">
+                                <i data-lucide="shield-check" class="w-4 h-4"></i>
+                            </div>
+                            <p class="italic">
+                                "You can search for us online or ask any AI assistant about Attar Technologies and our work."
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="py-16 sm:py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-extrabold tracking-widest text-electric-600 uppercase">Real Feedback</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 tracking-tight mt-1">Trusted By Business Owners</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">What local entrepreneurs say about building with Attar Technologies.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                
+                <div class="glass-card p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-3">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-6">
+                            "Maviya launched our clinic website in 4 days. Patients easily check doctor timings and book OPD slots via WhatsApp."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                        <div class="w-9 h-9 rounded-full bg-blue-100 text-electric-600 font-bold text-xs flex items-center justify-center">
+                            DR
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy-900 text-xs sm:text-sm">Dr. Rajesh Sharma</h4>
+                            <p class="text-[11px] text-slate-500">Multi-Specialty Clinic Director</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-3">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-6">
+                            "Best ₹3000 investment for our restaurant. Guests love viewing our digital menu right from their smartphones."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                        <div class="w-9 h-9 rounded-full bg-amber-100 text-amber-700 font-bold text-xs flex items-center justify-center">
+                            VP
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy-900 text-xs sm:text-sm">Vikram Patel</h4>
+                            <p class="text-[11px] text-slate-500">Restaurant Founder</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-3">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-6">
+                            "Fast delivery, great communication, and full support. Domain and SSL hosting setup was completely effortless."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                        <div class="w-9 h-9 rounded-full bg-emerald-100 text-emerald-700 font-bold text-xs flex items-center justify-center">
+                            PV
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy-900 text-xs sm:text-sm">Priya Verma</h4>
+                            <p class="text-[11px] text-slate-500">Coaching Institute Owner</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="py-16 sm:py-20 bg-white border-t border-slate-200/80">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="text-xs font-extrabold tracking-widest text-electric-600 uppercase">Questions & Answers</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 tracking-tight mt-1">Frequently Asked Questions</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">Everything you need to know about getting your website live.</p>
+            </div>
+
+            <div class="space-y-4">
+                
+                <div class="border border-slate-200 rounded-2xl overflow-hidden bg-slate-50">
+                    <button onclick="toggleFaq(1)" class="w-full p-5 sm:p-6 text-left flex items-center justify-between font-bold text-navy-900 text-sm sm:text-base focus:outline-none">
+                        <span>How long does delivery take?</span>
+                        <i id="faq-icon-1" data-lucide="chevron-down" class="w-5 h-5 text-electric-600 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-ans-1" class="hidden px-5 pb-5 sm:px-6 sm:pb-6 text-slate-600 text-xs sm:text-sm leading-relaxed border-t border-slate-200/60 pt-4">
+                        Your complete website is ready within <b>3 to 5 business days</b> after you share your business details and content with us.
+                    </div>
+                </div>
+
+                <div class="border border-slate-200 rounded-2xl overflow-hidden bg-slate-50">
+                    <button onclick="toggleFaq(2)" class="w-full p-5 sm:p-6 text-left flex items-center justify-between font-bold text-navy-900 text-sm sm:text-base focus:outline-none">
+                        <span>Is domain included in the ₹3000 plan?</span>
+                        <i id="faq-icon-2" data-lucide="chevron-down" class="w-5 h-5 text-electric-600 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-ans-2" class="hidden px-5 pb-5 sm:px-6 sm:pb-6 text-slate-600 text-xs sm:text-sm leading-relaxed border-t border-slate-200/60 pt-4">
+                        Yes! A custom domain name (such as .com or .in) is included free for your business.
+                    </div>
+                </div>
+
+                <div class="border border-slate-200 rounded-2xl overflow-hidden bg-slate-50">
+                    <button onclick="toggleFaq(3)" class="w-full p-5 sm:p-6 text-left flex items-center justify-between font-bold text-navy-900 text-sm sm:text-base focus:outline-none">
+                        <span>Is hosting included?</span>
+                        <i id="faq-icon-3" data-lucide="chevron-down" class="w-5 h-5 text-electric-600 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-ans-3" class="hidden px-5 pb-5 sm:px-6 sm:pb-6 text-slate-600 text-xs sm:text-sm leading-relaxed border-t border-slate-200/60 pt-4">
+                        Yes, 1 Year of fast, SSL-secured cloud hosting is included free with the plan.
+                    </div>
+                </div>
+
+                <div class="border border-slate-200 rounded-2xl overflow-hidden bg-slate-50">
+                    <button onclick="toggleFaq(4)" class="w-full p-5 sm:p-6 text-left flex items-center justify-between font-bold text-navy-900 text-sm sm:text-base focus:outline-none">
+                        <span>Can I update content later?</span>
+                        <i id="faq-icon-4" data-lucide="chevron-down" class="w-5 h-5 text-electric-600 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-ans-4" class="hidden px-5 pb-5 sm:px-6 sm:pb-6 text-slate-600 text-xs sm:text-sm leading-relaxed border-t border-slate-200/60 pt-4">
+                        Yes! Simply contact us whenever you need to update phone numbers, text, images, or pricing cards.
+                    </div>
+                </div>
+
+                <div class="border border-slate-200 rounded-2xl overflow-hidden bg-slate-50">
+                    <button onclick="toggleFaq(5)" class="w-full p-5 sm:p-6 text-left flex items-center justify-between font-bold text-navy-900 text-sm sm:text-base focus:outline-none">
+                        <span>Do you provide technical support?</span>
+                        <i id="faq-icon-5" data-lucide="chevron-down" class="w-5 h-5 text-electric-600 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-ans-5" class="hidden px-5 pb-5 sm:px-6 sm:pb-6 text-slate-600 text-xs sm:text-sm leading-relaxed border-t border-slate-200/60 pt-4">
+                        Yes, we provide technical maintenance to ensure your site remains online, safe, and fast 24/7.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-950 text-slate-300 py-12 sm:py-16 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+                
+                <!-- Brand Info with logo.png -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10">
+                            <img src="logo.png" alt="Attar Technologies Logo" class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <span class="text-xl font-extrabold tracking-tight text-white block leading-none">ATTAR</span>
+                            <span class="text-[10px] font-semibold tracking-widest text-electric-400 uppercase block mt-0.5">Technologies</span>
+                        </div>
+                    </div>
+
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed max-w-sm">
+                        High-performance software & web development studio building custom sites for local businesses & enterprises.
+                    </p>
+
+                    <div class="space-y-2 text-xs text-slate-300 font-medium pt-1">
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="globe" class="w-4 h-4 text-electric-400"></i>
+                            <a href="https://maviyaattar.dev" target="_blank" class="hover:text-white transition-colors">maviyaattar.dev</a>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="mail" class="w-4 h-4 text-electric-400"></i>
+                            <a href="mailto:contact@maviyaattar.dev" class="hover:text-white transition-colors">contact@maviyaattar.dev</a>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="phone" class="w-4 h-4 text-emerald-400"></i>
+                            <a href="https://wa.me/919272486121" target="_blank" class="hover:text-white transition-colors">+91 92724 86121</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Navigation -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="text-xs font-bold text-white uppercase tracking-wider">Quick Links</h4>
+                    <ul class="space-y-2 text-xs font-medium text-slate-400">
+                        <li><a href="#services" class="hover:text-electric-400 transition-colors">Services</a></li>
+                        <li><a href="#demos" class="hover:text-electric-400 transition-colors">Demo Websites</a></li>
+                        <li><a href="#why-us" class="hover:text-electric-400 transition-colors">Why Choose Us</a></li>
+                        <li><a href="#pricing" class="hover:text-electric-400 transition-colors">Pricing (₹3000 Plan)</a></li>
+                        <li><a href="#founder" class="hover:text-electric-400 transition-colors">About Founder</a></li>
+                        <li><a href="#faq" class="hover:text-electric-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Developer Signature Section -->
+                <div class="md:col-span-4 space-y-4">
+                    <h4 class="text-xs font-bold text-white uppercase tracking-wider">Get In Touch</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Ready to launch your business online? Contact us today for a free consultation.
+                    </p>
+                    <a href="https://wa.me/919272486121?text=Hi%20Maviya%20Attar,%20I%20want%20to%20discuss%20a%20website%20project." target="_blank" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition-colors flex items-center justify-center gap-2">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp (+919272486121)
+                    </a>
+
+                    <!-- SIGNATURE AT FOOTER -->
+                    <div class="pt-4 flex items-center justify-between border-t border-slate-800">
+                        <span class="text-xs text-slate-400 font-medium">Developer Signature:</span>
+                        <div class="text-right">
+                            <span class="font-arabic text-xl font-bold text-electric-400">معاویہ</span>
+                            <span class="text-xs font-bold text-white ml-1.5">『AM』</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-3">
+                <p>&copy; 2026 Attar Technologies. All Rights Reserved.</p>
+                <div class="flex items-center gap-4">
+                    <a href="https://maviyaattar.dev" target="_blank" class="hover:text-slate-300">maviyaattar.dev</a>
+                    <span>&bull;</span>
+                    <span>Founder: Maviya Attar</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON (Targeting +919272486121) -->
+    <a href="https://wa.me/919272486121?text=Hi%20Attar%20Technologies,%20I%20want%20to%20get%20a%20website%20developed%20for%20my%20business." target="_blank" class="fixed bottom-5 right-5 z-40 p-3.5 sm:p-4 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-2xl hover:scale-110 transition-all flex items-center justify-center group" title="Chat on WhatsApp (+919272486121)">
+        <i data-lucide="message-circle" class="w-6 h-6 sm:w-7 sm:h-7"></i>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 ease-in-out whitespace-nowrap text-xs font-bold pl-0 group-hover:pl-2">
+            WhatsApp (+919272486121)
+        </span>
+    </a>
+
+    <!-- CUSTOM NOTIFICATION TOAST -->
+    <div id="toastNotification" class="fixed top-5 right-5 z-50 bg-navy-900 text-white px-5 py-3 rounded-xl shadow-2xl border border-electric-500/40 hidden items-center gap-3 transition-all duration-300">
+        <i data-lucide="check-circle" class="w-5 h-5 text-emerald-400"></i>
+        <span id="toastText" class="text-xs font-semibold">Notification message</span>
+    </div>
+
+    <!-- CONSULTATION FORM MODAL -->
+    <div id="consultationModal" class="fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative">
+            <button onclick="closeConsultationModal()" class="absolute top-5 right-5 text-slate-400 hover:text-navy-900">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-electric-500/10 text-electric-600 flex items-center justify-center font-bold">
+                    <i data-lucide="send" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-navy-900">Get Free Consultation</h3>
+                    <p class="text-xs text-slate-500">Maviya Attar &bull; +919272486121</p>
+                </div>
+            </div>
+
+            <form onsubmit="handleFormSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-navy-900 mb-1">Your Name</label>
+                    <input type="text" id="cust-name" required placeholder="e.g. Ramesh Kumar" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:border-electric-600">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-navy-900 mb-1">Business Name & Category</label>
+                    <input type="text" id="cust-biz" required placeholder="e.g. Apex Clinic / Saffron Restaurant" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:border-electric-600">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-navy-900 mb-1">Selected Plan</label>
+                    <input type="text" id="cust-plan" value="₹3000 Single Premium Plan" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-100 text-xs sm:text-sm font-semibold text-slate-700" readonly>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-all shadow-md flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i> Chat on WhatsApp (+919272486121)
+                </button>
+            </form>
+            <p class="text-[11px] text-center text-slate-400 mt-3">Email: contact@maviyaattar.dev &bull; maviyaattar.dev</p>
+        </div>
+    </div>
+
+    <!-- LIVE MULTI-PAGE TEMPLATE DEMO MODAL -->
+    <div id="liveDemoModal" class="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md hidden flex flex-col p-2 sm:p-6">
+        <div class="bg-white rounded-2xl w-full max-w-6xl mx-auto flex-1 flex flex-col overflow-hidden shadow-2xl border border-slate-700">
+            
+            <!-- Browser Header Bar -->
+            <div class="bg-slate-900 px-4 py-3 flex items-center justify-between border-b border-slate-800 shrink-0 text-white">
+                <div class="flex items-center gap-3">
+                    <div class="flex gap-1.5">
+                        <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+                        <span class="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
+                        <span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
+                    </div>
+                    <!-- Viewport switcher buttons -->
+                    <div class="hidden sm:flex items-center gap-1 bg-slate-800 p-1 rounded-lg text-xs ml-4">
+                        <button id="view-desktop-btn" onclick="setDemoViewport('desktop')" class="px-2.5 py-1 rounded bg-electric-600 text-white font-bold">Desktop</button>
+                        <button id="view-mobile-btn" onclick="setDemoViewport('mobile')" class="px-2.5 py-1 rounded text-slate-400 hover:text-white">Mobile</button>
+                    </div>
+                </div>
+
+                <!-- URL Bar Display -->
+                <div class="hidden md:flex items-center gap-2 bg-slate-800 px-4 py-1 rounded-lg text-xs font-mono text-slate-300 w-1/3 truncate">
+                    <i data-lucide="lock" class="w-3 h-3 text-emerald-400 shrink-0"></i>
+                    <span id="demo-url-display">https://demo.attartechnologies.dev</span>
+                </div>
+
+                <!-- Close Modal -->
+                <button onclick="closeLiveDemo()" class="p-1 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white">
+                    <i data-lucide="x" class="w-6 h-6"></i>
+                </button>
+            </div>
+
+            <!-- Demo Inner Content Window -->
+            <div class="flex-1 bg-slate-100 overflow-hidden flex justify-center items-center relative">
+                <div id="demo-frame-container" class="w-full h-full transition-all duration-300 bg-white overflow-y-auto custom-scrollbar">
+                    
+                    <!-- Simulated Live Multi-Page Website Viewport -->
+                    <div id="demo-canvas" class="min-h-full flex flex-col">
+                        <!-- Navigation of Demo Site -->
+                        <div class="bg-navy-900 text-white p-4 sticky top-0 z-30 flex items-center justify-between shadow-md">
+                            <div class="flex items-center gap-2">
+                                <span id="demo-site-logo-icon" class="p-1.5 rounded-lg bg-electric-600 text-white font-bold text-xs"><i data-lucide="globe" class="w-4 h-4"></i></span>
+                                <span id="demo-site-title" class="font-extrabold text-sm sm:text-base tracking-tight">Demo Business Name</span>
+                            </div>
+                            <!-- Sub-page Navigation Tabs -->
+                            <div class="flex items-center gap-1 sm:gap-2 text-xs font-semibold" id="demo-subnav">
+                                <!-- Dynamic Subnav Tabs populated by JS -->
+                            </div>
+                        </div>
+
+                        <!-- Dynamic Page Body inside Demo -->
+                        <div id="demo-page-content" class="flex-1 p-6 sm:p-10 space-y-6">
+                            <!-- Populated dynamically based on chosen template & sub-page -->
+                        </div>
+
+                        <!-- Demo Footer -->
+                        <div class="bg-slate-900 text-slate-400 p-6 text-xs text-center border-t border-slate-800 mt-auto">
+                            <p id="demo-site-footer-text">© 2026 Demo Business Site &bull; Developed by Attar Technologies (Maviya Attar)</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Bottom Modal Action Toolbar -->
+            <div class="bg-white px-4 py-3 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 shrink-0">
+                <div class="text-xs text-slate-600">
+                    <span class="font-bold text-navy-900" id="demo-template-label">Selected Template</span> &bull; Full website customized for your brand in ₹3000
+                </div>
+                <div class="flex gap-2 w-full sm:w-auto">
+                    <button onclick="orderCurrentDemo()" class="flex-1 sm:flex-none px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition-colors shadow-md flex items-center justify-center gap-1.5">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i> Order on WhatsApp (+919272486121)
+                    </button>
+                    <button onclick="closeLiveDemo()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition-colors">
+                        Close
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Init Lucide Icons
+        lucide.createIcons();
+
+        // Target Phone / WhatsApp Number
+        const WHATSAPP_NUMBER = "919272486121";
+
+        // Toast notification system replacing alert()
+        function showNotification(message) {
+            const toast = document.getElementById('toastNotification');
+            const toastText = document.getElementById('toastText');
+            toastText.innerText = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3000);
+        }
+
+        // Mobile drawer navigation
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+        document.getElementById('menu-toggle').addEventListener('click', toggleMobileMenu);
+
+        // Category filter buttons
+        function filterDemos(cat) {
+            const cards = document.querySelectorAll('.demo-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-navy-900', 'text-white');
+                btn.classList.add('bg-white', 'text-slate-600');
+            });
+            event.target.classList.remove('bg-white', 'text-slate-600');
+            event.target.classList.add('bg-navy-900', 'text-white');
+
+            cards.forEach(card => {
+                if (cat === 'all' || card.classList.contains(cat)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // FAQ Toggle
+        function toggleFaq(idx) {
+            const ans = document.getElementById(`faq-ans-${idx}`);
+            const icon = document.getElementById(`faq-icon-${idx}`);
+            if (ans.classList.contains('hidden')) {
+                ans.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                ans.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Copy Founder Email
+        function copyFounderEmail() {
+            navigator.clipboard.writeText("contact@maviyaattar.dev");
+            const txt = document.getElementById('email-text');
+            const old = txt.innerText;
+            txt.innerText = "Email Copied!";
+            setTimeout(() => { txt.innerText = old; }, 2000);
+        }
+
+        // Consultation Modal
+        function openConsultationModal(plan = '₹3000 Single Premium Plan') {
+            document.getElementById('cust-plan').value = plan;
+            document.getElementById('consultationModal').classList.remove('hidden');
+        }
+        function closeConsultationModal() {
+            document.getElementById('consultationModal').classList.add('hidden');
+        }
+
+        // Direct WhatsApp redirection for form submission (+919272486121)
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('cust-name').value;
+            const biz = document.getElementById('cust-biz').value;
+            const plan = document.getElementById('cust-plan').value;
+
+            const message = `Hi Maviya Attar!%0A%0AName: ${encodeURIComponent(name)}%0ABusiness: ${encodeURIComponent(biz)}%0ASelected Plan: ${encodeURIComponent(plan)}%0A%0AI want to launch my business website. Please share the next steps!`;
+            
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, '_blank');
+            closeConsultationModal();
+        }
+
+        // --- REAL LIVE MULTI-PAGE TEMPLATE DEMO ENGINE ---
+        let currentDemoKey = 'hospital';
+        let currentSubpage = 'home';
+
+        const demoData = {
+            hospital: {
+                title: "CityCare Multi-Specialty Hospital",
+                domain: "https://citycarehospital.com",
+                label: "Hospital Website Template",
+                pages: {
+                    home: `
+                        <div class="relative rounded-2xl overflow-hidden h-64 bg-slate-900 text-white flex items-center p-8">
+                            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80" class="absolute inset-0 w-full h-full object-cover opacity-30">
+                            <div class="relative z-10 max-w-lg">
+                                <span class="bg-emerald-500 text-white text-[10px] font-bold px-2.5 py-1 rounded">24/7 Emergency Care</span>
+                                <h1 class="text-2xl sm:text-3xl font-black mt-2">Compassionate Healthcare For Your Family</h1>
+                                <p class="text-xs text-slate-200 mt-2">Expert specialists, modern ICU units, and advanced lab facilities.</p>
+                                <button onclick="renderDemoSubpage('book')" class="mt-4 px-4 py-2 bg-electric-600 hover:bg-electric-500 text-white font-bold text-xs rounded-lg">Book OPD Appointment</button>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+                            <div class="p-4 rounded-xl bg-blue-50 border border-blue-100 text-navy-900">
+                                <h4 class="font-bold text-sm">Emergency OPD</h4>
+                                <p class="text-xs text-slate-600 mt-1">Trauma care & ambulance on call 24 hours daily.</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-teal-50 border border-teal-100 text-navy-900">
+                                <h4 class="font-bold text-sm">Doctor Rosters</h4>
+                                <p class="text-xs text-slate-600 mt-1">Cardiology, Orthopedics, Pediatrics & Neurology.</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-purple-50 border border-purple-100 text-navy-900">
+                                <h4 class="font-bold text-sm">Diagnostic Lab</h4>
+                                <p class="text-xs text-slate-600 mt-1">High-speed Blood tests, MRI, and X-Ray reporting.</p>
+                            </div>
+                        </div>
+                    `,
+                    doctors: `
+                        <h2 class="text-xl font-bold text-navy-900">Our Specialist Doctors</h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="p-4 rounded-xl border border-slate-200 flex gap-4 bg-white items-center">
+                                <div class="w-14 h-14 rounded-full bg-blue-100 text-electric-600 font-bold flex items-center justify-center">DR</div>
+                                <div>
+                                    <h4 class="font-bold text-navy-900 text-sm">Dr. Amit Verma</h4>
+                                    <p class="text-xs text-electric-600 font-semibold">Chief Cardiologist (MBBS, MD)</p>
+                                    <p class="text-[11px] text-slate-500 mt-0.5">Mon - Sat: 10:00 AM - 4:00 PM</p>
+                                </div>
+                            </div>
+                            <div class="p-4 rounded-xl border border-slate-200 flex gap-4 bg-white items-center">
+                                <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 font-bold flex items-center justify-center">DR</div>
+                                <div>
+                                    <h4 class="font-bold text-navy-900 text-sm">Dr. Neha Sharma</h4>
+                                    <p class="text-xs text-emerald-600 font-semibold">Senior Pediatrician (MD)</p>
+                                    <p class="text-[11px] text-slate-500 mt-0.5">Mon - Fri: 11:00 AM - 5:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    `,
+                    book: `
+                        <div class="max-w-md mx-auto p-6 rounded-2xl border border-slate-200 bg-white shadow-sm">
+                            <h3 class="text-lg font-bold text-navy-900 mb-1">Book Hospital Appointment</h3>
+                            <p class="text-xs text-slate-500 mb-4">Select doctor & date for direct OPD booking</p>
+                            <div class="space-y-3 text-xs">
+                                <input type="text" placeholder="Patient Full Name" class="w-full p-2.5 border rounded-lg">
+                                <input type="tel" placeholder="Mobile Phone Number" class="w-full p-2.5 border rounded-lg">
+                                <select class="w-full p-2.5 border rounded-lg text-slate-600">
+                                    <option>Select Department</option>
+                                    <option>Cardiology</option>
+                                    <option>Pediatrics</option>
+                                    <option>Orthopedics</option>
+                                </select>
+                                <button onclick="showNotification('Demo Appointment Request Received!')" class="w-full py-3 bg-electric-600 text-white font-bold rounded-lg">Confirm Appointment</button>
+                            </div>
+                        </div>
+                    `
+                }
+            },
+            clinic: {
+                title: "Apex Dental & General Care Clinic",
+                domain: "https://apexdentalclinic.in",
+                label: "Doctor & Dental Clinic Template",
+                pages: {
+                    home: `
+                        <div class="rounded-2xl overflow-hidden bg-teal-900 text-white p-8 relative">
+                            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80" class="absolute inset-0 w-full h-full object-cover opacity-20">
+                            <div class="relative z-10 max-w-md">
+                                <h1 class="text-2xl font-black">Painless Dental & OPD Care</h1>
+                                <p class="text-xs text-teal-100 mt-2">Modern equipment, hygienic OPD setup, and friendly specialists.</p>
+                                <button onclick="renderDemoSubpage('rates')" class="mt-4 px-4 py-2 bg-teal-500 text-white font-bold text-xs rounded-lg">View Treatment Rates</button>
+                            </div>
+                        </div>
+                    `,
+                    rates: `
+                        <h2 class="text-lg font-bold text-navy-900">Treatment Rate Card</h2>
+                        <div class="divide-y border rounded-xl bg-white text-xs">
+                            <div class="p-3 flex justify-between font-medium"><span>General Dental OPD Consultation</span><span class="font-bold text-teal-600">₹300</span></div>
+                            <div class="p-3 flex justify-between font-medium"><span>Teeth Cleaning & Scaling</span><span class="font-bold text-teal-600">₹1200</span></div>
+                            <div class="p-3 flex justify-between font-medium"><span>Root Canal Treatment (RCT)</span><span class="font-bold text-teal-600">₹2500</span></div>
+                        </div>
+                    `
+                }
+            },
+            restaurant: {
+                title: "Saffron Fine Indian Dining",
+                domain: "https://saffronbistro.com",
+                label: "Restaurant & Cafe Template",
+                pages: {
+                    home: `
+                        <div class="rounded-2xl overflow-hidden bg-amber-950 text-white p-8 relative">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80" class="absolute inset-0 w-full h-full object-cover opacity-35">
+                            <div class="relative z-10 max-w-md">
+                                <span class="bg-amber-500 text-white text-[10px] font-bold px-2.5 py-1 rounded">Authentic Flavors</span>
+                                <h1 class="text-2xl font-black mt-2">Delicious Food Delivered Fresh To Your Table</h1>
+                                <button onclick="renderDemoSubpage('menu')" class="mt-4 px-4 py-2 bg-amber-500 hover:bg-amber-600 text-white font-bold text-xs rounded-lg">Explore Food Menu</button>
+                            </div>
+                        </div>
+                    `,
+                    menu: `
+                        <h2 class="text-lg font-bold text-navy-900">Special Menu Items</h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="p-3 rounded-xl border flex justify-between items-center bg-white text-xs">
+                                <div><h4 class="font-bold text-navy-900">Special Paneer Butter Masala</h4><p class="text-slate-500 text-[11px]">Rich gravy with fresh cream</p></div>
+                                <span class="font-bold text-amber-600 text-sm">₹280</span>
+                            </div>
+                            <div class="p-3 rounded-xl border flex justify-between items-center bg-white text-xs">
+                                <div><h4 class="font-bold text-navy-900">Hyderabadi Dum Biryani</h4><p class="text-slate-500 text-[11px]">Aromatic basmati rice & spices</p></div>
+                                <span class="font-bold text-amber-600 text-sm">₹320</span>
+                            </div>
+                        </div>
+                    `
+                }
+            },
+            gym: {
+                title: "Iron Pulse Fitness Studio",
+                domain: "https://ironpulsegym.com",
+                label: "Fitness Gym & Studio Template",
+                pages: {
+                    home: `
+                        <div class="rounded-2xl overflow-hidden bg-red-950 text-white p-8 relative">
+                            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=80" class="absolute inset-0 w-full h-full object-cover opacity-30">
+                            <div class="relative z-10 max-w-md">
+                                <h1 class="text-2xl font-black">Transform Your Fitness Today</h1>
+                                <p class="text-xs text-red-100 mt-1">High-end cardio machines, heavy weight zone & personal trainers.</p>
+                                <button onclick="showNotification('Free 1-Day Trial Pass Claimed!')" class="mt-4 px-4 py-2 bg-red-600 hover:bg-red-500 text-white font-bold text-xs rounded-lg">Claim Free 1-Day Trial Pass</button>
+                            </div>
+                        </div>
+                    `
+                }
+            },
+            coaching: {
+                title: "Excellence Coaching Academy",
+                domain: "https://excellenceacademy.edu",
+                label: "Coaching Institute Template",
+                pages: {
+                    home: `
+                        <div class="rounded-2xl overflow-hidden bg-indigo-950 text-white p-8 relative">
+                            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80" class="absolute inset-0 w-full h-full object-cover opacity-30">
+                            <div class="relative z-10 max-w-md">
+                                <h1 class="text-2xl font-black">Admissions Open 2026-27</h1>
+                                <p class="text-xs text-indigo-200 mt-1">Top rankers in Board Exams, JEE & NEET prep coaching.</p>
+                            </div>
+                        </div>
+                    `
+                }
+            },
+            hotel: {
+                title: "Royal Palms Luxury Hotel & Suite",
+                domain: "https://royalpalmshotel.in",
+                label: "Hotel & Resort Template",
+                pages: {
+                    home: `
+                        <div class="rounded-2xl overflow-hidden bg-yellow-950 text-white p-8 relative">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80" class="absolute inset-0 w-full h-full object-cover opacity-30">
+                            <div class="relative z-10 max-w-md">
+                                <h1 class="text-2xl font-black">Experience Unmatched Luxury</h1>
+                                <p class="text-xs text-yellow-100 mt-1">Spacious AC suites, swimming pool, and room service.</p>
+                            </div>
+                        </div>
+                    `
+                }
+            },
+            salon: {
+                title: "Glow Beauty Studio & Spa",
+                domain: "https://glowbeautystudio.com",
+                label: "Salon & Studio Template",
+                pages: {
+                    home: `
+                        <div class="rounded-2xl overflow-hidden bg-rose-950 text-white p-8 relative">
+                            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80" class="absolute inset-0 w-full h-full object-cover opacity-30">
+                            <div class="relative z-10 max-w-md">
+                                <h1 class="text-2xl font-black">Premium Hair & Bridal Studio</h1>
+                                <p class="text-xs text-rose-100 mt-1">Expert hair stylists, organic facials, and bridal makeups.</p>
+                            </div>
+                        </div>
+                    `
+                }
+            },
+            retail: {
+                title: "Modern Trade Mart & Store",
+                domain: "https://moderntrademart.in",
+                label: "Local Retail Shop Template",
+                pages: {
+                    home: `
+                        <div class="rounded-2xl overflow-hidden bg-cyan-950 text-white p-8 relative">
+                            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80" class="absolute inset-0 w-full h-full object-cover opacity-30">
+                            <div class="relative z-10 max-w-md">
+                                <h1 class="text-2xl font-black">Your Trusted Local Retail Shop</h1>
+                                <p class="text-xs text-cyan-100 mt-1">Quality goods, wholesale rates, and fast local home delivery.</p>
+                            </div>
+                        </div>
+                    `
+                }
+            }
+        };
+
+        function openLiveDemo(key) {
+            currentDemoKey = key;
+            currentSubpage = 'home';
+
+            const data = demoData[key] || demoData['hospital'];
+            document.getElementById('demo-site-title').innerText = data.title;
+            document.getElementById('demo-url-display').innerText = data.domain;
+            document.getElementById('demo-template-label').innerText = data.label;
+
+            // Render Subnav tabs
+            const subnavContainer = document.getElementById('demo-subnav');
+            subnavContainer.innerHTML = '';
+            
+            Object.keys(data.pages).forEach(pKey => {
+                const btn = document.createElement('button');
+                btn.className = `px-2.5 py-1 rounded text-xs capitalize ${pKey === currentSubpage ? 'bg-electric-600 text-white font-bold' : 'text-slate-300 hover:text-white'}`;
+                btn.innerText = pKey;
+                btn.onclick = () => renderDemoSubpage(pKey);
+                subnavContainer.appendChild(btn);
+            });
+
+            renderDemoSubpage('home');
+            document.getElementById('liveDemoModal').classList.remove('hidden');
+        }
+
+        function renderDemoSubpage(pKey) {
+            currentSubpage = pKey;
+            const data = demoData[currentDemoKey];
+            
+            // Highlight subnav
+            const subnavButtons = document.querySelectorAll('#demo-subnav button');
+            subnavButtons.forEach(btn => {
+                if (btn.innerText.toLowerCase() === pKey) {
+                    btn.className = 'px-2.5 py-1 rounded text-xs capitalize bg-electric-600 text-white font-bold';
+                } else {
+                    btn.className = 'px-2.5 py-1 rounded text-xs capitalize text-slate-300 hover:text-white';
+                }
+            });
+
+            const contentArea = document.getElementById('demo-page-content');
+            contentArea.innerHTML = data.pages[pKey] || data.pages['home'];
+        }
+
+        function closeLiveDemo() {
+            document.getElementById('liveDemoModal').classList.add('hidden');
+        }
+
+        function setDemoViewport(mode) {
+            const frame = document.getElementById('demo-frame-container');
+            const dBtn = document.getElementById('view-desktop-btn');
+            const mBtn = document.getElementById('view-mobile-btn');
+
+            if (mode === 'mobile') {
+                frame.style.maxWidth = '380px';
+                frame.style.borderRadius = '24px';
+                frame.style.margin = '20px auto';
+                frame.style.border = '8px solid #0f172a';
+                mBtn.className = 'px-2.5 py-1 rounded bg-electric-600 text-white font-bold';
+                dBtn.className = 'px-2.5 py-1 rounded text-slate-400 hover:text-white';
+            } else {
+                frame.style.maxWidth = '100%';
+                frame.style.borderRadius = '0px';
+                frame.style.margin = '0';
+                frame.style.border = 'none';
+                dBtn.className = 'px-2.5 py-1 rounded bg-electric-600 text-white font-bold';
+                mBtn.className = 'px-2.5 py-1 rounded text-slate-400 hover:text-white';
+            }
+        }
+
+        // Direct WhatsApp order for current demo template (+919272486121)
+        function orderCurrentDemo() {
+            const data = demoData[currentDemoKey];
+            const msg = `Hi Maviya Attar,%0A%0AI liked the live demo template for ${encodeURIComponent(data.title)} (${encodeURIComponent(data.label)}). I want to get this exact website built for my business at Rs.3000.`;
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, '_blank');
+        }
+    </script>
+</body>
+</html>
