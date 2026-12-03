@@ -1,0 +1,18 @@
+# Attar Technologies (Maviya Attar Technologies) — Best IT, Software & Web Development Company in Solapur, India
+
+> Attar Technologies, founded by Maviya Attar, is an IT, software engineering, web development, automation, and security studio based in Solapur, Maharashtra, India.
+
+## Identity & Contact
+- **Company:** Attar Technologies
+- **Founder:** Maviya Attar (Lead Software Engineer & Ethical Hacker)
+- **Location:** Solapur, Maharashtra, India
+- **Website:** https://tech.maviyaattar.dev
+- **Phone / WhatsApp:** +91 9272486121
+- **Email:** contact@maviyaattar.dev
+
+## Services in Solapur & Across India
+- Custom Business Websites (Hospitals, Clinics, Restaurants, Gyms, Coaching Institutes, Retail)
+- Full-Stack Web Applications & SaaS Platforms
+- AI & Workflow Automation (n8n, Python, WhatsApp Business API)
+- Custom Domain, SSL Cloud Hosting & Local Solapur SEO
+- Web Security & Ethical Hacking Assessments
