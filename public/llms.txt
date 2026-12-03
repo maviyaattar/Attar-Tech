@@ -1,0 +1,29 @@
+# Maviya Attar Technologies — Software Engineering, Web Development & Automation Studio (Solapur, India)
+
+> Maviya Attar Technologies (founded by Maviya Attar) is a software engineering, full-stack web development, workflow automation, and AI systems studio based in Solapur, Maharashtra, India.
+
+## Identity & Contact
+- **Company:** Maviya Attar Technologies (MAT)
+- **Founder:** Maviya Attar
+- **Location:** Solapur, Maharashtra 413001, India
+- **Website:** https://tech.maviyaattar.dev
+- **Phone / WhatsApp:** +91 9272486121
+- **Email:** contact@maviyaattar.dev
+- **GitHub:** https://github.com/maviyaattar
+
+## Core Services
+- **Web Development:** Next.js, React, full-stack web applications, and SEO-first business websites
+- **Custom Software Development:** Internal operations tools, portals, REST/GraphQL APIs, and databases
+- **Workflow & n8n Automation:** Self-hosted n8n pipelines, Python bots, webhook orchestration, CRM sync
+- **WhatsApp Business Automation:** Automated lead qualification, notifications, and support workflows
+- **AI Solutions:** Practical LLM integrations, document intelligence, and semantic search
+- **SaaS Engineering:** Multi-tenant web applications, authentication, and admin consoles
+- **Security & Hardening:** Web security assessments and production hardening
+
+## Key Pages
+- Home: https://tech.maviyaattar.dev/
+- Services: https://tech.maviyaattar.dev/services
+- Portfolio: https://tech.maviyaattar.dev/portfolio
+- Templates: https://tech.maviyaattar.dev/templates
+- About: https://tech.maviyaattar.dev/about
+- Contact: https://tech.maviyaattar.dev/contact
