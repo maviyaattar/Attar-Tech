@@ -16,6 +16,8 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { TRUST_CAPABILITIES } from "@/data/companyData";
+import { Card } from "@/components/ui/Card";
+import { Badge } from "@/components/ui/Badge";
 
 const ICON_MAP: Record<string, React.ElementType> = {
   Globe,
@@ -34,53 +36,59 @@ const ICON_MAP: Record<string, React.ElementType> = {
 
 export const CapabilitiesGrid: React.FC = () => {
   return (
-    <section className="py-20 bg-[#090B0E] border-b border-zinc-800/80">
+    <section className="py-24 bg-[#07090E] relative overflow-hidden border-t border-slate-800/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl mb-12 space-y-3">
-          <h2 className="text-3xl sm:text-4xl font-bold text-zinc-50 tracking-tight">
-            What We Engineer
+        {/* Section Header */}
+        <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
+          <Badge variant="cyan" size="md">
+            Capabilities &amp; Systems
+          </Badge>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
+            What We Engineer &amp; Build
           </h2>
-          <p className="text-zinc-400 text-base">
-            Focused web platforms, internal software, and automated pipelines built without bloated templates.
+          <p className="text-slate-400 text-base sm:text-lg">
+            From lightning-fast consumer websites and SaaS platforms to deep business process automations and AI systems.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        {/* Capabilities 12-Card Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {TRUST_CAPABILITIES.map((item) => {
             const Icon = ICON_MAP[item.icon] || Globe;
             return (
-              <div
+              <Card
                 key={item.id}
-                className="group flex flex-col justify-between p-6 rounded-xl bg-[#11141A] border border-zinc-800/90 hover:border-emerald-500/40 transition-colors duration-200"
+                className="group relative flex flex-col justify-between h-full bg-[#0A0E1A]/80 hover:bg-[#0E1526]/90 border-slate-800 hover:border-blue-500/40 transition-all duration-300"
               >
                 <div>
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="p-2 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
+                  {/* Icon & Badge Header */}
+                  <div className="flex items-center justify-between mb-5">
+                    <div className="p-2.5 rounded-xl bg-blue-950/40 border border-blue-800/40 text-blue-400 group-hover:text-cyan-300 group-hover:scale-110 transition-all duration-300">
                       <Icon className="w-5 h-5" />
                     </div>
-                    <span className="text-xs font-mono text-zinc-400">
+                    <span className="text-[11px] font-mono font-medium text-slate-400 px-2.5 py-0.5 rounded-full bg-slate-900 border border-slate-800">
                       {item.badge}
                     </span>
                   </div>
 
-                  <h3 className="text-lg font-semibold text-zinc-100 mb-2">
+                  {/* Title & Description */}
+                  <h3 className="text-lg font-bold text-slate-100 group-hover:text-white mb-2">
                     {item.title}
                   </h3>
-                  <p className="text-sm text-zinc-400 leading-relaxed">
+                  <p className="text-sm text-slate-400 leading-relaxed">
                     {item.description}
                   </p>
                 </div>
 
-                <div className="pt-4 mt-5 border-t border-zinc-800/70">
+                <div className="pt-5 mt-5 border-t border-slate-800/60 flex items-center justify-between">
                   <Link
                     href="/services"
-                    className="text-xs font-mono text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1.5"
+                    className="text-xs font-mono text-blue-400 font-semibold group-hover:underline flex items-center gap-1"
                   >
-                    <span>View service scope</span>
-                    <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                    Explore specifications <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </Link>
                 </div>
-              </div>
+              </Card>
             );
           })}
         </div>
